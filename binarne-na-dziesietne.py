@@ -17,8 +17,11 @@ def dziesietne (a):
             dziesietna+=int(i)*(2 ** potega)
             potega+=1
       return dziesietna
-n=(input("podaj liczbe binarna: "))
-print(dziesietne(n))
+def run():
+ n=(input("podaj liczbe binarna: "))
+ print(dziesietne(n))
+if __name__ == "__main__":
+    run()
       
 # def dz_sz (a):
 #     slownik = {

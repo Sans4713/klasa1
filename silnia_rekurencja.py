@@ -3,6 +3,9 @@ def silnia(n):
         return 1
     else:
         return n * silnia(n-1)
-    
-n = int(input("podaj liczbe: "))
-print(silnia(n))
+
+def run():
+ n = int(input("podaj liczbe: "))
+ print(silnia(n))
+if __name__ == "__main__":
+    run()

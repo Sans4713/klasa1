@@ -4,5 +4,9 @@ def silnia(n):
         wynik = wynik * i
     return wynik
 
-n = int(input("podaj liczbe: "))
-print(silnia(n))
+def run():
+    n = int(input("podaj liczbe: "))
+    print(silnia(n))
+
+if __name__ == "__main__":
+    run()

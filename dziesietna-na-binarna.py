@@ -5,5 +5,8 @@ def binarne (a):
             binarna=str(reszta)+binarna
             a=a//2
         return binarna
-n=(int(input("podaj liczbe dziesietna: ")))
-print(binarne(n))
+def run():
+ n=(int(input("podaj liczbe dziesietna: ")))
+ print(binarne(n))
+if __name__ == "__main__":
+    run()

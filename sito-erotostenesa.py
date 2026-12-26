@@ -17,6 +17,10 @@ def sito(a):
        else:
           continue
     return wynik 
-n = int(input("podaj zakres: "))
-print(sito(n))
+
+def run():
+ n = int(input("podaj zakres: "))
+ print(sito(n))
+if __name__ == "__main__":
+    run()
         
