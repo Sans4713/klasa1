@@ -17,5 +17,6 @@ def sito(a):
        else:
           continue
     return wynik 
-print(sito(1000))
+n = int(input("podaj zakres: "))
+print(sito(n))
         

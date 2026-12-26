@@ -7,5 +7,6 @@ def czynnik(liczba):
             liczba = liczba / dzielnik
         dzielnik += 1
     return czynniki
-print(czynnik(13))
+n = int(input("podaj liczbe:"))
+print(czynnik(n))
     

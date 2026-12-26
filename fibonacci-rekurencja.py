@@ -7,4 +7,5 @@ def fibonacci(n):
         return fibonacci(n - 1) + fibonacci(n - 2)
 
 ile = int(input("ile wyrazow w ciagu: "))
-print(fibonacci(ile))
+for i in range(ile):
+    print(fibonacci(i), end=" ")
